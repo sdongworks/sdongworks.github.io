@@ -3,60 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>개인정보처리방침 — 대동남지도</title>
+<title>개인정보처리방침 — 대동남지도: 한반도 디펜스</title>
 <style>
-  body { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; font: 17px/1.6 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #2b2b2b; background: #f3e9d2; }
+  body { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; font: 17px/1.6 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #2b2b2b; background: #f3e9d2; word-break: keep-all; }
   h1 { font-size: 26px; } h2 { font-size: 20px; margin-top: 32px; }
   table { border-collapse: collapse; width: 100%; font-size: 15px; } th, td { border: 1px solid #c9bda0; padding: 8px; text-align: left; vertical-align: top; }
-  th { background: #ede1c4; } a { color: #3b5b92; } code { background: #ede1c4; padding: 0 4px; }
+  th { background: #ede1c4; } a { color: #3b5b92; word-break: break-all; }
 </style>
 </head>
 <body>
-<h1>개인정보처리방침 — 대동남지도</h1>
-<p>시행일: 2026-10-18</p>
-<p><strong>SdongWorks</strong>(이하 "개발자")는 "대동남지도" 앱(이하 "앱")과 관련하여 다음과 같이 개인정보를 처리합니다.</p>
+<h1>개인정보처리방침 — 대동남지도: 한반도 디펜스</h1>
+<p>시행일: 2026년 12월 26일</p>
+<p><strong>SdongWorks</strong>(이하 "개발자")는 안드로이드 앱 「대동남지도: 한반도 디펜스」(패키지 <code>com.sdongworks.daedongnam</code>, 이하 "앱")에서 다음과 같이 개인정보를 처리합니다.</p>
 
-<h2>1. 앱이 수집하는 정보</h2>
-<p>앱에는 로그인·회원가입이 없습니다. 랭킹과 점수 검수를 위해 앱이 아래 정보를 만들어 개발자의 서버에 보냅니다. 이름·이메일·전화번호·위치 같은 개인 식별 정보는 받지 않습니다.</p>
+<h2>1. 기본 원칙</h2>
+<ul>
+  <li>앱에는 회원 가입 · 로그인 · 계정이 없습니다. 개발자는 이름 · 이메일 · 전화번호 · 위치를 받지 않습니다.</li>
+  <li>개발자는 서버를 운영하지 않습니다. 게임 진행(훈장, 이어 하기, 설정, 구매 여부 임시 저장)은 <strong>기기 안에만</strong> 저장되고, 앱을 지우면 함께 지워집니다.</li>
+  <li>앱이 기기 밖과 통신하는 경우는 아래 두 가지뿐입니다 — ① 보상형 광고(Google AdMob), ② 인앱 구매(Google Play 결제). 둘 다 Google이 직접 처리합니다.</li>
+</ul>
+
+<h2>2. 보상형 광고 (Google AdMob)</h2>
+<p>앱에는 배너 · 전면 광고가 없습니다. 이용자가 「광고 보고 …」 단추를 직접 누를 때만 보상형 광고가 나옵니다(카드 다시 뽑기 · 원군 부르기 · 군공 두 배). 광고를 보여 주고 불러오기 위해 앱에 포함된 Google 모바일 광고 SDK가 아래 정보를 Google로 보낼 수 있습니다.</p>
 <table>
-<tr><th>정보</th><th>내용</th><th>목적</th></tr>
-<tr><td>익명 플레이어 ID</td><td>서버가 만든 무작위 ID와 인증 토큰(서버에는 토큰의 해시만 저장)</td><td>내 기록을 구분하기 위해</td></tr>
-<tr><td>앱 식별자</td><td>앱이 처음 실행될 때 만든 무작위 값. 기기의 하드웨어 ID나 광고 ID가 아닙니다</td><td>중복 가입 확인</td></tr>
-<tr><td>닉네임</td><td>서버가 "〈고을〉 나그네 〈번호〉" 형식으로 지어 줍니다. 사용자가 입력하지 않습니다</td><td>랭킹 표시</td></tr>
-<tr><td>게임 기록</td><td>시작 고을, 출발 기록(언제 어느 산으로 출발했는지), 서버가 다시 계산한 게임 상태(채운 칸·깃발·점수)</td><td>점수 검수와 랭킹</td></tr>
+  <tr><th>항목</th><th>목적</th></tr>
+  <tr><td>광고 ID(Android 광고 식별자), 앱 세트 ID</td><td>광고 제공 · 부정 사용 방지 · 광고 성과 측정</td></tr>
+  <tr><td>IP 주소(대략적인 위치 추정에 쓰일 수 있음)</td><td>광고 제공 · 부정 사용 방지</td></tr>
+  <tr><td>광고와의 상호작용(본 광고, 누른 광고), 앱 실행 정보</td><td>광고 제공 · 성과 측정</td></tr>
+  <tr><td>오류 기록 · 성능 진단 정보, 기기 기종 · 운영체제 버전</td><td>광고 SDK 동작 확인</td></tr>
 </table>
-<p>칸·깃발·레벨·알림 설정 같은 나머지 진행 상황은 기기 안에만 저장됩니다.</p>
-
-<h2>2. 보관과 위탁</h2>
 <ul>
-<li>서버는 Cloudflare, Inc.(미국)의 Workers·D1 서비스(아시아·태평양 리전)를 사용합니다. 개발자는 Cloudflare에 저장·처리를 위탁하며, Cloudflare는 이 데이터를 자체 목적으로 사용하지 않습니다.</li>
-<li>전송은 HTTPS로 암호화됩니다.</li>
-<li>기록은 사용자가 삭제하거나 삭제를 요청할 때까지 보관합니다. 서비스를 종료하면 전부 삭제합니다.</li>
+  <li>유럽 경제 지역 · 영국 · 스위스 등 법이 요구하는 지역에서는 처음 실행할 때 Google의 동의 화면(UMP)이 나오고, 멈춤 화면의 「광고 설정」에서 언제든 다시 바꿀 수 있습니다.</li>
+  <li>「전 시대 바로 열기」를 구매한 이용자에게는 광고를 불러오지 않고 같은 보상을 바로 줍니다.</li>
+  <li>기기의 설정 → Google → 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+  <li>Google의 처리 방식: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> · <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 </ul>
 
-<h2 id="delete">3. 삭제</h2>
+<h2>3. 인앱 구매 (Google Play 결제)</h2>
 <ul>
-<li><strong>앱 안에서</strong>: 설정 → "내 기록 지우기". 기기의 기록과 서버의 플레이어 ID·닉네임·게임 기록이 즉시 삭제됩니다.</li>
-<li><strong>이메일로</strong>: 앱을 지운 뒤라면 <a href="mailto:sdongworks@gmail.com">sdongworks@gmail.com</a> 으로 요청해 주세요. 앱 설정 화면에 보이는 닉네임을 알려 주시면 찾아서 삭제합니다(확인 뒤 7일 안에 처리).</li>
-<li>앱만 삭제하면 기기의 기록은 지워지지만 서버의 익명 기록은 남습니다. 위 두 방법 중 하나로 지워 주세요.</li>
+  <li>「전 시대 바로 열기」는 한 번 사는 상품입니다. 결제는 Google Play가 처리하며, 개발자는 결제 수단 · 카드 정보를 받지 않습니다.</li>
+  <li>구매 여부를 확인하기 위해 앱이 기기의 Google Play에 구매 내역을 묻고, 결과만 기기 안에 저장합니다. 앱을 다시 깔면 같은 Google 계정의 구매를 「구매 복원」으로 되찾을 수 있습니다.</li>
+  <li>Google Play 결제 라이브러리는 결제 기능 진단 정보를 Google로 보낼 수 있습니다.</li>
 </ul>
 
-<h2>4. 제3자 SDK</h2>
-<p>광고·분석·크래시 보고 SDK를 쓰지 않습니다. 앱에 광고가 없습니다.</p>
+<h2>4. 보관과 삭제</h2>
+<ul>
+  <li>기기 안의 기록은 앱 데이터를 지우거나 앱을 삭제하면 지워집니다. 개발자가 따로 보관하는 정보는 없습니다.</li>
+  <li>광고 · 결제 과정에서 Google이 처리한 정보의 보관과 삭제는 Google의 정책을 따릅니다.</li>
+</ul>
 
-<h2>5. 알림</h2>
-<p>도착·라이벌 알림은 전부 기기가 예약하는 로컬 알림입니다. 서버 푸시는 없습니다. 설정에서 끌 수 있습니다.</p>
+<h2>5. 아동</h2>
+<p>앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
-<h2>6. 아동의 개인정보</h2>
-<p>이 앱은 만 13세 이상을 대상으로 하며, 아동을 대상으로 개인정보를 수집하지 않습니다.</p>
+<h2>6. 문의</h2>
+<p>개인정보 보호 책임자: SdongWorks · 이메일 <a href="mailto:sdongworks@gmail.com">sdongworks@gmail.com</a><br>
+문의와 권리 행사 요청은 위 이메일로 받으며, 받은 이메일은 처리 후 1년 뒤 삭제합니다.</p>
 
-<h2>7. 데이터 출처</h2>
-<p>봉우리 이름·위치·높이는 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 기여자</a>(ODbL), 행정구역 경계는 통계청 SGIS / <a href="https://github.com/vuski/admdongkor">vuski·admdongkor</a>(CC BY 4.0)입니다. 이는 공개 지리 데이터이며 사용자 정보와 무관합니다.</p>
-
-<h2>8. 문의</h2>
-<p>개인정보 관련 문의: <a href="mailto:sdongworks@gmail.com">sdongworks@gmail.com</a></p>
-
-<h2>9. 변경</h2>
-<p>이 방침이 바뀌면 앱 업데이트 설명과 이 페이지에 고지합니다.</p>
+<h2>7. 바뀌는 경우</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
 </body>
 </html>
