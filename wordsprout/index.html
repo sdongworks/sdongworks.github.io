@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>말틔움 - 아이 말 기록과 설명 | WordSprout</title>
+  <meta name="description" content="들은 말을 적어 두고, 그 말의 소리와 쓰임을 연구 자료와 함께 읽는 부모용 기록장이에요.">
+  <meta property="og:title" content="말틔움 - 아이 말 기록과 설명">
+  <meta property="og:description" content="들은 말을 적어 두고, 그 말의 소리와 쓰임을 연구 자료와 함께 읽는 부모용 기록장이에요.">
+  <meta property="og:image" content="https://sdongworks.github.io/wordsprout/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="새싹 모양의 말틔움 로고">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="icon.png">
+  <style>
+    :root {
+      --sage: #3F6B4A;
+      --muted: #4E473B;
+      --rule: #D8CFBD;
+      background: #FBF5EA;
+      color: #1C1C17;
+      font: 1rem/1.65 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    body { max-width: 62rem; margin: auto; padding: 0 1.25rem; }
+    h1, h2, p { margin: 0; }
+    header { padding: clamp(2.5rem, 7vw, 5rem) 0 2.5rem; text-align: center; }
+    header img {
+      display: block;
+      margin: auto;
+      border: 1px solid #ECE4D4;
+      border-radius: 28%;
+    }
+    h1 { margin: 1rem 0 .75rem; font-size: clamp(2.5rem, 6vw, 3.5rem); font-weight: 500; line-height: 1.25; }
+    header p { max-width: 25em; margin: auto; font-size: 1.125rem; text-wrap: balance; }
+    .features { display: grid; gap: 1rem; }
+    section { padding: 1.5rem; border-radius: 1.25rem; background: #FFFCF6; }
+    svg {
+      display: block;
+      width: 1.75rem;
+      height: 1.75rem;
+      fill: none;
+      stroke: var(--sage);
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    h2 { margin: 1rem 0 .5rem; font-size: 1.25rem; font-weight: 500; }
+    section p, .notice { color: var(--muted); }
+    .notice { margin: 2rem auto; max-width: 36em; font-size: .9375rem; text-align: center; text-wrap: balance; }
+    footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.5rem 0 2rem;
+      border-top: 1px solid var(--rule);
+    }
+    a { padding: .75rem 0; color: var(--sage); text-underline-offset: .25em; }
+    a:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+    .play {
+      margin-top: .75rem;
+      padding: .75rem 1.5rem;
+      background: var(--sage);
+      color: white;
+      border-radius: 2rem;
+      text-decoration: none;
+    }
+    @media (min-width: 48rem) {
+      .features { grid-template-columns: repeat(3, 1fr); }
+      footer { flex-direction: row; gap: 1.5rem; }
+      .play { margin: 0 0 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icon.png" width="96" height="96" alt="">
+    <h1>말틔움</h1>
+    <p>들은 말을 적어 두고, 그 말의 소리와 쓰임을 연구 자료와 함께 읽는 부모용 기록장이에요.</p>
+  </header>
+  <main>
+    <div class="features">
+      <section>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 21l1-5L16.5 3.5a2.83 2.83 0 0 1 4 4L8 20zM14.5 5.5l4 4M13 21h8"/>
+        </svg>
+        <h2>눌러서 적기</h2>
+        <p>자주 쓰는 낱말은 눌러서 고르고, 다르게 들렸으면 “까까”, “맘마”처럼 들린 대로 고쳐 적어요.</p>
+      </section>
+      <section>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>
+        </svg>
+        <h2>근거 자료와 함께 읽기</h2>
+        <p>소리, 말의 종류, 쓰임을 근거 자료와 함께 읽어요. 설명 문장마다 어떤 연구 자료에서 온 내용인지 함께 보여 줘요.</p>
+      </section>
+      <section>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="2.5"/>
+          <path d="M8 3v18M11.5 8h5M11.5 12h3"/>
+        </svg>
+        <h2>상담 준비 노트</h2>
+        <p>구독하면 상담 때 이야기해 볼 만한 것을 미리 적어 두고, 적은 말과 함께 문서로 만들어요.</p>
+      </section>
+    </div>
+    <p class="notice">말틔움은 의료기기가 아니며, 아이의 발달을 진단·평가·치료하지 않습니다. 앱의 설명은 공개된 연구 자료를 소개하는 일반 정보입니다.</p>
+  </main>
+  <footer>
+    <a href="/policies/wordsprout.html">개인정보처리방침</a>
+    <a href="mailto:sdongworks@gmail.com">sdongworks@gmail.com</a>
+    <!-- TODO: Replace # with the Google Play listing URL when available. -->
+    <a class="play" href="#" aria-disabled="true">Google Play · 출시 준비 중</a>
+  </footer>
+</body>
+</html>
